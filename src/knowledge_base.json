@@ -1,0 +1,295 @@
+
+{
+  "categories": {
+    "account_basics": {
+      "title": "Account & Basics",
+      "icon": "💳",
+      "topics": [
+        {
+          "id": "what_is_credit_card",
+          "title": "What is a Credit Card?",
+          "keywords": ["credit card", "define", "meaning", "explain", "what is"],
+          "content": {
+            "summary": "A credit card is a financial tool that allows you to borrow money from a bank up to a predetermined limit for purchases.",
+            "key_points": [
+              "Borrow and repay repeatedly up to your credit limit",
+              "Interest-free period: 20-50 days if paid in full",
+              "Earn rewards points on spending",
+              "Emergency funds access",
+              "Build credit history and score"
+            ]
+          }
+        },
+        {
+          "id": "eligibility",
+          "title": "Eligibility Criteria",
+          "keywords": ["eligibility", "qualify", "criteria", "requirements", "minimum income"],
+          "content": {
+            "summary": "Age 21-65, minimum income ₹25k/month for Classic card, credit score 700+, 2 years work experience.",
+            "key_points": [
+              "Age requirement: 21-65 years",
+              "Classic card: ₹25k/month income",
+              "Gold card: ₹50k/month income",
+              "Platinum card: ₹1L/month income",
+              "Credit score: 700+ preferred",
+              "Employment: 2 years total, 1 year current job"
+            ]
+          }
+        },
+        {
+          "id": "how_to_apply",
+          "title": "How to Apply",
+          "keywords": ["apply", "application", "get credit card", "how to get"],
+          "content": {
+            "summary": "Apply online in 5 minutes. Upload documents, get decision in 3-7 days, card delivered in 7-10 days.",
+            "key_points": [
+              "Fill online form (3-5 minutes)",
+              "Upload PAN, Aadhaar, salary slips, bank statements",
+              "Application decision: 3-7 business days",
+              "Card delivery: 7-10 business days",
+              "Total timeline: 10-17 business days",
+              "Documents: PAN (mandatory), Aadhaar, income proof"
+            ]
+          }
+        }
+      ]
+    },
+    "transactions": {
+      "title": "Transactions & Limits",
+      "icon": "💰",
+      "topics": [
+        {
+          "id": "transaction_limits",
+          "title": "Transaction Limits",
+          "keywords": ["limit", "transaction limit", "daily limit", "spending limit"],
+          "content": {
+            "summary": "Classic: ₹50k/transaction, Gold: ₹2L/transaction, Platinum: ₹5L/transaction. Daily limits apply.",
+            "key_points": [
+              "Classic: ₹50k per transaction, ₹1L daily",
+              "Gold: ₹2L per transaction, ₹3L daily",
+              "Platinum: ₹5L per transaction, ₹10L daily",
+              "Online: 70% of total credit limit",
+              "ATM cash: ₹25k per day",
+              "Contactless: ₹5k (no PIN required)"
+            ]
+          }
+        },
+        {
+          "id": "emi_conversion",
+          "title": "EMI Conversion",
+          "keywords": ["emi", "installment", "convert to emi", "monthly payment"],
+          "content": {
+            "summary": "Convert purchases above ₹2,500 into EMI. Tenure: 3-24 months. Interest: 12-17% p.a. Processing fee: ₹199 + GST.",
+            "key_points": [
+              "Minimum amount: ₹2,500",
+              "Tenure options: 3, 6, 9, 12, 18, 24 months",
+              "Interest rates: 12-17% p.a. based on tenure",
+              "Processing fee: ₹199 + 18% GST = ₹235",
+              "Convert within 30 days of purchase",
+              "Example: ₹50k for 12 months = ₹4,583/month EMI"
+            ]
+          }
+        },
+        {
+          "id": "international_usage",
+          "title": "International Usage",
+          "keywords": ["international", "abroad", "foreign", "overseas", "travel"],
+          "content": {
+            "summary": "Enable before travel. Charges: 3.5% currency markup + 18% GST = 4.13% total. Choose local currency at merchant.",
+            "key_points": [
+              "Default: Disabled for security",
+              "Enable: Via app or customer care",
+              "Advance notice: 24 hours before travel",
+              "Charges: 3.5% + GST = 4.13% total",
+              "Always choose LOCAL currency (not INR)",
+              "Avoid ATM withdrawals abroad (expensive)"
+            ]
+          }
+        }
+      ]
+    },
+    "billing": {
+      "title": "Billing & Payments",
+      "icon": "📄",
+      "topics": [
+        {
+          "id": "billing_cycle",
+          "title": "Billing Cycle",
+          "keywords": ["billing", "statement", "due date", "cycle"],
+          "content": {
+            "summary": "Monthly statement on fixed date, payment due 20 days later. Interest-free period: 20-50 days.",
+            "key_points": [
+              "Statement date: Fixed every month (e.g., 5th)",
+              "Due date: 20 days after statement (e.g., 25th)",
+              "Grace period: 3 days after due date",
+              "Interest-free: 20-50 days based on purchase date",
+              "Example: Buy on Dec 6 → Statement Jan 5 → Due Jan 25"
+            ]
+          }
+        },
+        {
+          "id": "payment_methods",
+          "title": "Payment Methods",
+          "keywords": ["pay", "payment", "how to pay", "payment options", "upi"],
+          "content": {
+            "summary": "UPI (instant, free), Net Banking, Debit Card, NEFT/RTGS, Auto-debit, Cash at branch.",
+            "key_points": [
+              "UPI: Instant, free (PhonePe, GPay, Paytm)",
+              "Net Banking: 2-4 hours, free",
+              "Debit Card: Instant, small fee may apply",
+              "NEFT/RTGS: 2-6 hours, free",
+              "Auto-debit: Automatic, free (recommended)",
+              "Cash: Same day at branch, free"
+            ]
+          }
+        },
+        {
+          "id": "minimum_due",
+          "title": "Minimum Due",
+          "keywords": ["minimum", "minimum due", "partial payment"],
+          "content": {
+            "summary": "5-10% of outstanding. Paying minimum avoids late fees but incurs 3.5% monthly interest on balance.",
+            "key_points": [
+              "Amount: 5-10% of total outstanding",
+              "Pros: No late fee, account stays active",
+              "Cons: 3.5% monthly interest (42% p.a.)",
+              "Example: ₹50k due → ₹2.5k minimum",
+              "Interest: ₹47.5k × 3.5% = ₹1,663/month",
+              "Always pay full if possible"
+            ]
+          }
+        },
+        {
+          "id": "autopay",
+          "title": "AutoPay Setup",
+          "keywords": ["autopay", "auto debit", "automatic payment"],
+          "content": {
+            "summary": "Auto-deduct bill from bank account. Options: minimum due, total amount, or fixed amount. Free service.",
+            "key_points": [
+              "Never miss payment",
+              "No late fees",
+              "Options: Minimum/Total/Fixed amount",
+              "Setup: App → Payments → AutoPay",
+              "SMS before each debit",
+              "Can cancel anytime",
+              "Free service"
+            ]
+          }
+        }
+      ]
+    },
+    "rewards": {
+      "title": "Rewards & Benefits",
+      "icon": "🎁",
+      "topics": [
+        {
+          "id": "reward_points",
+          "title": "Reward Points",
+          "keywords": ["rewards", "points", "earn points", "reward rate"],
+          "content": {
+            "summary": "Classic: 1 pt/₹200, Gold: 1 pt/₹150, Platinum: 1 pt/₹100. Value: ₹0.25-0.50 per point. Expire in 2-3 years.",
+            "key_points": [
+              "Classic: 1 point per ₹200 spent",
+              "Gold: 1 point per ₹150 spent",
+              "Platinum: 1 point per ₹100 spent",
+              "Point value: ₹0.25-0.50 depending on redemption",
+              "Dining: 2x points (Gold+)",
+              "Travel: 3x points (Platinum+)",
+              "Expiry: 2-3 years from earning"
+            ]
+          }
+        },
+        {
+          "id": "redeem_rewards",
+          "title": "Redeem Rewards",
+          "keywords": ["redeem", "use points", "cashback", "redemption"],
+          "content": {
+            "summary": "Redeem for statement credit, vouchers, travel, products. Minimum: 1000 points. 1000 pts = ₹250 statement credit.",
+            "key_points": [
+              "Statement credit: 1000 pts = ₹250 (2-3 days)",
+              "Vouchers: Amazon, Flipkart (instant)",
+              "Travel: Flights, hotels (1-2 days)",
+              "Products: Electronics, lifestyle (5-7 days)",
+              "Airline miles: 4 pts = 1 mile",
+              "Minimum: 1000 points for most options"
+            ]
+          }
+        },
+        {
+          "id": "lounge_access",
+          "title": "Airport Lounge",
+          "keywords": ["lounge", "airport", "lounge access", "travel benefits"],
+          "content": {
+            "summary": "Gold: 4 visits/year, Platinum: Unlimited domestic, Signature: Unlimited worldwide. 1000+ lounges.",
+            "key_points": [
+              "Classic: Not available",
+              "Gold: 4 domestic visits/year",
+              "Platinum: Unlimited domestic, 4 international",
+              "Signature: Unlimited worldwide",
+              "Network: 1000+ lounges in India",
+              "How: Show card + boarding pass",
+              "Amenities: Food, Wi-Fi, shower (select)"
+            ]
+          }
+        }
+      ]
+    },
+    "card_management": {
+      "title": "Card Management",
+      "icon": "🔧",
+      "topics": [
+        {
+          "id": "block_card",
+          "title": "Block/Lost Card",
+          "keywords": ["block", "lost", "stolen", "freeze card"],
+          "content": {
+            "summary": "Block via app/SMS/call immediately. Zero liability on fraud. Replacement: 7-10 days, free first time.",
+            "key_points": [
+              "Block methods: App (instant), SMS, Call 1800-XXX-XXXX",
+              "SMS: BLOCK XXXX to 5676765 (last 4 digits)",
+              "All transactions blocked immediately",
+              "Cannot unblock (security measure)",
+              "Replacement: 7-10 days, new card number",
+              "Charges: Free first time, ₹200 second time",
+              "Zero liability: 100% protection if reported in 3 days"
+            ]
+          }
+        },
+        {
+          "id": "change_pin",
+          "title": "Change/Reset PIN",
+          "keywords": ["pin", "change pin", "reset pin", "forgot pin"],
+          "content": {
+            "summary": "Change at ATM, app, or customer care. Forgot PIN: ATM 'Forgot PIN' option with OTP. Blocked: 24hr unblock.",
+            "key_points": [
+              "ATM: Insert card → PIN Services → Change PIN",
+              "App: Cards → PIN Services → Change PIN",
+              "Forgot PIN: ATM → Forgot PIN → OTP → New PIN",
+              "PIN blocked: 3 wrong attempts",
+              "Unblock: Via app or customer care (24 hours)",
+              "Never use: 1234, DOB, phone number",
+              "Change every 6 months"
+            ]
+          }
+        },
+        {
+          "id": "upgrade_card",
+          "title": "Card Upgrade",
+          "keywords": ["upgrade", "better card", "premium card"],
+          "content": {
+            "summary": "Upgrade after 6 months. Classic→Gold, Gold→Platinum. Need higher income, good history. Decision: 3-5 days.",
+            "key_points": [
+              "Eligibility: 6 months usage, good repayment",
+              "Classic → Gold: Need ₹50k/month income",
+              "Gold → Platinum: Need ₹1L/month income",
+              "Benefits: Higher limits, better rewards",
+              "Process: App → Cards → Upgrade",
+              "Documents: Updated income proof may be needed",
+              "Decision: 3-5 business days"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
