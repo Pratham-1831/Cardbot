@@ -44,12 +44,16 @@ When logged in, click "Show Dashboard" to see:
 - ⚡ Quick action buttons
 
 ## Output 
-<img width="2938" height="1766" alt="image" src="https://github.com/user-attachments/assets/cc864383-b23d-4652-b644-6ac630085e85" />
+<img width="2940" height="1766" alt="image" src="https://github.com/user-attachments/assets/5bb3a853-b0ef-4e8b-800e-86ea04840287" />
 
-<img width="2938" height="1766" alt="image" src="https://github.com/user-attachments/assets/58a08f2c-18e9-44b9-ad49-4427966bda4c" />
+<img width="2936" height="1764" alt="image" src="https://github.com/user-attachments/assets/5b3f1363-e430-4382-b403-1d26266ae033" />
+
+
 
 
 Generic Queries:
-<img width="2936" height="1760" alt="image" src="https://github.com/user-attachments/assets/7e439b2a-40e7-4d62-9f0a-1641b131e699" />
+<img width="2936" height="1762" alt="image" src="https://github.com/user-attachments/assets/c99b6bbf-88c2-42c4-8c2d-f97d799f329c" /> 
 
-<img width="2936" height="1766" alt="image" src="https://github.com/user-attachments/assets/ac31fa56-30dc-4296-89a3-872f13f4e8ff" />
+<img width="2934" height="1758" alt="image" src="https://github.com/user-attachments/assets/07752b57-190a-4cff-8cb3-14719ce76625" />
+
+
